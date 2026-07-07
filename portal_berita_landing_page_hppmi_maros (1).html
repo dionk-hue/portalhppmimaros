@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- PRIMARY SEO META TAGS -->
+    <title>HPPMI Maros - Portal Berita, Riset Daerah & Landing Page Resmi</title>
+    <meta name="description" content="Portal Berita Resmi & Pusat Riset Himpunan Pemuda Pelajar Mahasiswa Indonesia (HPPMI) Maros. Media advokasi intelektual, riset sosial ekologi Butta Salewangang, dan informasi pengaderan sejak 1963.">
+    <meta name="keywords" content="HPPMI Maros, Maros, Butta Salewangang, Mahasiswa Maros, Organisasi Maros, Berita Maros, Riset Maros, LPA HPPMI Maros, Chaidir Syam, Beasiswa Maros, Pemuda Pelopor Sulsel">
+    <meta name="author" content="PB HPPMI Maros">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://hppmi-maros.org">
+
+    <!-- OPEN GRAPH / FACEBOOK SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hppmi-maros.org/">
+    <meta property="og:title" content="HPPMI Maros - Satu Arah Menyongsong Era Emas Kepemimpinan">
+    <meta property="og:description" content="Wadah perjuangan intelektual pemuda, pelajar, dan mahasiswa Kabupaten Maros. Konsisten mengawal kebijakan publik dan melahirkan pemimpin berintegritas.">
+    <meta property="og:image" content="https://placehold.co/1200x630/047857/ffffff?text=HPPMI+Maros+Official+Portal">
+
+    <!-- TWITTER CARD SEO -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://hppmi-maros.org/">
+    <meta property="twitter:title" content="HPPMI Maros - Portal Berita & Riset Daerah Resmi">
+    <meta property="twitter:description" content="Akses berita terkini, jurnal riset publik, dan keanggotaan mahasiswa daerah Kabupaten Maros secara transparan.">
+    <meta property="twitter:image" content="https://placehold.co/1200x630/047857/ffffff?text=HPPMI+Maros+Official+Portal">
+
+    <!-- GOOGLE STRUCTURED DATA / SCHEMA.ORG FOR LOCAL ORGANIZATION & PORTAL -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GovernmentOrganization",
+      "name": "HPPMI Maros",
+      "alternateName": "Himpunan Pemuda Pelajar Mahasiswa Indonesia Kabupaten Maros",
+      "url": "https://hppmi-maros.org",
+      "logo": "https://placehold.co/500x500/047857/ffffff?text=HPPMI",
+      "foundingDate": "1963-11-10",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Cempaka No. 89, Kelurahan Baju Bodoa, Kecamatan Maros Baru",
+        "addressLocality": "Maros",
+        "addressRegion": "Sulawesi Selatan",
+        "postalCode": "90515",
+        "addressCountry": "ID"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+62-821-4432-xxxx",
+        "contactType": "Humas PB HPPMI",
+        "email": "pbhppmimaros@gmail.com"
+      },
+      "sameAs": [
+        "https://www.facebook.com/hppmi.maros",
+        "https://www.instagram.com/pb_hppmimaros",
+        "https://www.youtube.com/channel/hppmimaros"
+      ]
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans for modern corporate look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for professional iconography -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        hppmi: {
+                            green: '#047857',      /* Forest Green representing Butta Salewangang */
+                            darkgreen: '#064e3b',  /* Deep organizational green */
+                            lightgreen: '#d1fae5', /* Soft accent green */
+                            gold: '#d97706',       /* Gold representing achievement and glory */
+                            lightgold: '#fef3c7',  /* Soft amber accent */
+                            dark: '#0f172a',       /* Elegant dark blue/gray for text */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .transition-all-300 {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #047857;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #064e3b;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- NAVIGATION BAR -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo & Brand -->
+                <div class="flex items-center gap-3 cursor-pointer" onclick="navigateTo('beranda')">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-hppmi-green to-hppmi-darkgreen flex items-center justify-center text-white shadow-md shadow-hppmi-green/20">
+                        <svg class="w-8 h-8 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v3m0 12v3M4 10h16"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-lg font-extrabold tracking-tight text-hppmi-darkgreen leading-tight">HPPMI MAROS</span>
+                        <span class="block text-[10px] font-bold text-hppmi-gold tracking-widest uppercase">Butta Salewangang</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+                    <a href="javascript:void(0)" onclick="navigateTo('beranda')" id="nav-beranda" class="text-sm font-bold text-hppmi-green transition-all-300">Beranda</a>
+                    <a href="javascript:void(0)" onclick="navigateTo('tentang')" id="nav-tentang" class="text-sm font-semibold text-slate-600 transition-all-300 hover:text-hppmi-green">Profil & Sejarah</a>
+                    <a href="javascript:void(0)" onclick="navigateTo('komisariat')" id="nav-komisariat" class="text-sm font-semibold text-slate-600 transition-all-300 hover:text-hppmi-green">Komisariat</a>
+                    <a href="javascript:void(0)" onclick="navigateTo('berita')" id="nav-berita" class="text-sm font-semibold text-slate-600 transition-all-300 hover:text-hppmi-green">Portal Berita</a>
+                    <a href="javascript:void(0)" onclick="navigateTo('riset')" id="nav-riset" class="text-sm font-semibold text-slate-600 transition-all-300 hover:text-hppmi-green">Riset Daerah</a>
+                    <!-- Direct Portal Admin Access -->
+                    <a href="javascript:void(0)" onclick="navigateTo('admin')" id="nav-admin" class="text-sm font-semibold text-slate-500 hover:text-red-600 transition-all-300 flex items-center gap-1.5"><i class="fa-solid fa-lock text-xs"></i> Admin</a>
+                </nav>
+
+                <!-- Action Button & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openJoinModal()" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold text-white bg-hppmi-green hover:bg-hppmi-darkgreen rounded-xl transition-all-300 shadow-md shadow-hppmi-green/10 hover:shadow-lg hover:-translate-y-0.5">
+                        <i class="fa-solid font-bold fa-user-plus mr-2"></i> Gabung Anggota
+                    </button>
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 hover:text-hppmi-green focus:outline-none md:hidden">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white/95 backdrop-blur-lg px-4 py-4 space-y-3 shadow-inner">
+            <a href="javascript:void(0)" onclick="navigateTo('beranda')" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-hppmi-green">Beranda</a>
+            <a href="javascript:void(0)" onclick="navigateTo('tentang')" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-hppmi-green">Profil & Sejarah</a>
+            <a href="javascript:void(0)" onclick="navigateTo('komisariat')" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-hppmi-green">Komisariat & Cabang</a>
+            <a href="javascript:void(0)" onclick="navigateTo('berita')" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-hppmi-green">Portal Berita</a>
+            <a href="javascript:void(0)" onclick="navigateTo('riset')" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-hppmi-green">Riset Daerah</a>
+            <a href="javascript:void(0)" onclick="navigateTo('admin')" class="block px-4 py-3 rounded-xl text-base font-bold text-red-600 hover:bg-red-50"><i class="fa-solid fa-lock mr-2"></i>Portal Admin</a>
+            <button onclick="openJoinModal(); toggleMobileMenu()" class="w-full flex items-center justify-center px-4 py-3 text-base font-bold text-white bg-hppmi-green hover:bg-hppmi-darkgreen rounded-xl transition-all-300">
+                <i class="fa-solid fa-user-plus mr-2"></i> Gabung Anggota
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN WRAPPER -->
+    <main>
+        <!-- SECTION 1: LANDING PAGE BERANDA (HERO) -->
+        <section id="section-beranda" class="relative overflow-hidden bg-gradient-to-b from-slate-900 via-hppmi-darkgreen/90 to-slate-950 text-white pt-20 pb-32">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(4,120,87,0.3),transparent_60%)] pointer-events-none"></div>
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(217,119,6,0.15),transparent_50%)] pointer-events-none"></div>
+            <div class="absolute inset-0 opacity-[0.03] bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:4rem_4rem]" pointer-events-none></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Left Hero Content -->
+                    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs font-bold text-amber-300 tracking-wider uppercase mx-auto lg:mx-0">
+                            <i class="fa-solid fa-shield-halved text-xs"></i> Eksistensi Sejak 1963
+                        </div>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] text-white">
+                            Satu Arah Menyongsong <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-yellow-400 to-emerald-400">Era Emas</span> Kepemimpinan HPPMI Maros
+                        </h1>
+                        <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-medium leading-relaxed">
+                            Wadah perjuangan intelektual pemuda, pelajar, dan mahasiswa Kabupaten Maros. Konsisten melahirkan pemimpin berkarakter, inovatif, dan berdedikasi demi kemakmuran <span class="italic font-semibold text-emerald-300">Butta Salewangang</span>.
+                        </p>
+                        <!-- Hero CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                            <button onclick="navigateTo('berita')" class="px-8 py-4 text-sm font-bold text-white bg-gradient-to-r from-hppmi-green to-emerald-600 hover:from-emerald-600 hover:to-hppmi-green rounded-xl shadow-lg shadow-emerald-950/40 hover:shadow-emerald-900/60 transition-all-300 hover:-translate-y-1">
+                                <i class="fa-solid fa-newspaper mr-2"></i> Baca Berita Terkini
+                            </button>
+                            <button onclick="navigateTo('tentang')" class="px-8 py-4 text-sm font-bold text-slate-100 bg-white/10 hover:bg-white/20 border border-white/20 hover:border-white/40 rounded-xl backdrop-blur-sm transition-all-300 hover:-translate-y-1">
+                                <i class="fa-solid fa-circle-info mr-2"></i> Jelajahi Profil Kami
+                            </button>
+                        </div>
+                        <!-- Hero Quick Stats -->
+                        <div class="grid grid-cols-3 gap-4 sm:gap-6 pt-10 max-w-md mx-auto lg:mx-0 border-t border-white/10">
+                            <div>
+                                <span class="block text-2xl sm:text-3xl font-extrabold text-amber-400">17+</span>
+                                <span class="block text-xs text-slate-400 uppercase tracking-widest font-semibold mt-1">Komisariat</span>
+                            </div>
+                            <div>
+                                <span class="block text-2xl sm:text-3xl font-extrabold text-emerald-400">60+</span>
+                                <span class="block text-xs text-slate-400 uppercase tracking-widest font-semibold mt-1">Tahun Pengabdian</span>
+                            </div>
+                            <div>
+                                <span class="block text-2xl sm:text-3xl font-extrabold text-blue-400">10k+</span>
+                                <span class="block text-xs text-slate-400 uppercase tracking-widest font-semibold mt-1">Alumni Aktif</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Content (Visual Emblem & Modern Card) -->
+                    <div class="lg:col-span-5 relative flex justify-center">
+                        <div class="relative w-full max-w-[380px] aspect-square rounded-3xl bg-gradient-to-tr from-slate-800 to-slate-900 border border-white/10 shadow-2xl p-8 flex flex-col justify-between overflow-hidden group">
+                            <div class="absolute -inset-10 bg-gradient-to-tr from-hppmi-green to-hppmi-gold opacity-10 blur-3xl group-hover:opacity-25 transition-all duration-700"></div>
+                            
+                            <div class="flex justify-between items-start relative z-10">
+                                <span class="text-[10px] font-extrabold tracking-widest uppercase px-3 py-1 bg-white/10 rounded-full border border-white/10 text-amber-400">Informasi Resmi</span>
+                                <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center border border-white/10">
+                                    <i class="fa-solid fa-fingerprint text-xs text-slate-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col items-center justify-center my-6 relative z-10">
+                                <div class="w-24 h-24 rounded-2xl bg-gradient-to-tr from-hppmi-green to-emerald-500 flex items-center justify-center shadow-inner shadow-black/20 mb-4 transform group-hover:scale-105 duration-300">
+                                    <i class="fa-solid fa-graduation-cap text-5xl text-amber-300"></i>
+                                </div>
+                                <h3 class="text-xl font-bold tracking-wide">PB HPPMI MAROS</h3>
+                                <p class="text-xs text-amber-400 font-bold mt-1 tracking-widest uppercase">Kolektif Presidium</p>
+                            </div>
+
+                            <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-400 relative z-10">
+                                <div>
+                                    <span class="block font-semibold text-slate-300">Sekretariat Baru:</span>
+                                    <span class="block text-[10px]">Jl. Cempaka No. 89, Maros Baru</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-slate-500"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: PROFIL & SEJARAH (ABOUT) -->
+        <section id="section-tentang" class="py-24 bg-white hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <!-- Left Column: Visual Timeline -->
+                    <div class="space-y-6">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 bg-slate-50 p-6">
+                            <div class="h-64 rounded-2xl bg-gradient-to-br from-emerald-800 to-emerald-950 relative overflow-hidden flex flex-col justify-end p-6 text-white mb-6">
+                                <div class="absolute inset-0 bg-black/40"></div>
+                                <div class="absolute -right-10 -top-10 w-44 h-44 rounded-full bg-hppmi-gold/10 blur-2xl"></div>
+                                <div class="relative z-10 space-y-2">
+                                    <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Butta Salewangang</span>
+                                    <h4 class="text-2xl font-black">Tanah Kelahiran & Perjuangan</h4>
+                                    <p class="text-xs text-slate-200">Kabupaten Maros dengan eksotisme karst, gua prasejarah, dan keindahan kupu-kupu Bantimurung, menjadi ruh pengabdian kader HPPMI.</p>
+                                </div>
+                            </div>
+                            <div class="space-y-4">
+                                <h4 class="font-extrabold text-slate-900 text-lg border-b pb-2 flex items-center justify-between">
+                                    <span>Milestones Sejarah</span>
+                                    <span class="text-xs text-hppmi-green bg-emerald-50 px-3 py-1 rounded-full font-bold">Intelektual Muda</span>
+                                </h4>
+                                <div class="relative border-l-2 border-emerald-500 pl-4 space-y-4 ml-2">
+                                    <div class="relative">
+                                        <div class="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-emerald-600 ring-4 ring-white"></div>
+                                        <h5 class="text-sm font-bold text-slate-900">10 November 1963</h5>
+                                        <p class="text-xs text-slate-500 mt-0.5">Pendirian resmi organisasi sebagai wadah pemersatu pelajar & mahasiswa daerah Maros.</p>
+                                    </div>
+                                    <div class="relative">
+                                        <div class="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-emerald-600 ring-4 ring-white"></div>
+                                        <h5 class="text-sm font-bold text-slate-900">Perluasan Jaringan Nasional</h5>
+                                        <p class="text-xs text-slate-500 mt-0.5">Ekspansi pembentukan komisariat di berbagai Universitas Negeri dan Swasta di Sulawesi Selatan.</p>
+                                    </div>
+                                    <div class="relative">
+                                        <div class="absolute -left-[21px] top-1.5 w-2 h-2 rounded-full bg-emerald-600 ring-4 ring-white"></div>
+                                        <h5 class="text-sm font-bold text-slate-900">10 November 2025</h5>
+                                        <p class="text-xs text-slate-500 mt-0.5">Peresmian Gedung Sekretariat Baru di Jl. Cempaka No. 89 oleh Bupati Maros, Dr. H.A.S. Chaidir Syam.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Vision & Mission -->
+                    <div class="space-y-8">
+                        <div>
+                            <span class="text-xs font-bold text-hppmi-gold tracking-widest uppercase block mb-2">Selayang Pandang</span>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-hppmi-darkgreen tracking-tight leading-tight">
+                                Dedikasi HPPMI Maros Melampaui Batas Generasi
+                            </h2>
+                            <p class="text-slate-600 mt-4 leading-relaxed text-sm sm:text-base">
+                                Himpunan Pemuda Pelajar Mahasiswa Indonesia (HPPMI) Maros adalah elemen pemuda pelopor di Sulawesi Selatan. Sejak dideklarasikan, organisasi ini memegang teguh asas intelektualitas, moralitas, dan kerakyatan, memosisikan diri sebagai mitra kritis sekaligus strategis bagi kemajuan Kabupaten Maros.
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200/60">
+                            <div class="flex gap-4 border-b border-slate-200 pb-3 mb-4">
+                                <button onclick="switchTab('visi')" id="tab-visi-btn" class="text-sm font-bold pb-2 border-b-2 border-hppmi-green text-hppmi-green transition-all-300">Visi Utama</button>
+                                <button onclick="switchTab('misi')" id="tab-misi-btn" class="text-sm font-semibold pb-2 text-slate-500 hover:text-slate-800 transition-all-300">Misi Organisasi</button>
+                            </div>
+                            <div id="tab-visi-content" class="space-y-3">
+                                <p class="text-sm text-slate-700 italic leading-relaxed">
+                                    "Terwujudnya HPPMI Maros sebagai lokomotif gerakan intelektual pemuda dan mahasiswa yang bersatu, progresif, mandiri, serta berintegritas guna mewujudkan Butta Salewangang yang unggul dan berkemajuan."
+                                </p>
+                            </div>
+                            <div id="tab-misi-content" class="hidden space-y-3">
+                                <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc pl-4 leading-relaxed">
+                                    <li>Membina kepribadian pemuda, pelajar, dan mahasiswa yang beriman, bertaqwa, dan berintelektual tinggi.</li>
+                                    <li>Menyelenggarakan kaderisasi berjenjang yang adaptif terhadap tantangan era digital dan kepemimpinan masa depan.</li>
+                                    <li>Mendorong partisipasi aktif kader dalam perumusan kebijakan pembangunan daerah yang pro-rakyat.</li>
+                                    <li>Menjaga nilai-nilai luhur budaya lokal Bugis-Makassar dalam sendi-sendi kehidupan modern.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: JARINGAN KOMISARIAT & CABANG (INTERACTIVE CARDS) -->
+        <section id="section-komisariat" class="py-24 bg-slate-50 relative hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-xs font-bold text-hppmi-gold tracking-widest uppercase block mb-2">Jejaring Struktural</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-hppmi-darkgreen tracking-tight">Komisariat Perguruan Tinggi & Kecamatan</h2>
+                    <p class="text-slate-500 mt-4 text-sm sm:text-base">
+                        Kekuatan HPPMI Maros bersumber dari sinergi ratusan kader aktif yang tersebar di berbagai kampus besar dan 14 wilayah kecamatan di Kabupaten Maros.
+                    </p>
+                </div>
+
+                <div class="flex justify-center gap-3 mb-10 overflow-x-auto pb-2 scrollbar-none">
+                    <button onclick="filterNetwork('all')" id="net-btn-all" class="px-5 py-2.5 text-xs font-bold rounded-xl bg-hppmi-green text-white shadow-md shadow-hppmi-green/10 whitespace-nowrap">Semua Jaringan</button>
+                    <button onclick="filterNetwork('kampus')" id="net-btn-kampus" class="px-5 py-2.5 text-xs font-bold rounded-xl bg-white text-slate-600 hover:bg-slate-100 whitespace-nowrap">Komisariat Kampus</button>
+                    <button onclick="filterNetwork('kecamatan')" id="net-btn-kecamatan" class="px-5 py-2.5 text-xs font-bold rounded-xl bg-white text-slate-600 hover:bg-slate-100 whitespace-nowrap">Komisariat Kecamatan</button>
+                    <button onclick="filterNetwork('otonom')" id="net-btn-otonom" class="px-5 py-2.5 text-xs font-bold rounded-xl bg-white text-slate-600 hover:bg-slate-100 whitespace-nowrap">Lembaga Otonom</button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="network-grid">
+                    <!-- Cards Loaded dynamically via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: PORTAL BERITA (NEWS PORTAL) -->
+        <section id="section-berita" class="py-24 bg-white relative hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 border-b border-slate-100 pb-8">
+                    <div>
+                        <span class="text-xs font-bold text-hppmi-gold tracking-widest uppercase block mb-2">Pusat Informasi</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-hppmi-darkgreen tracking-tight">Kabar & Aktivitas Terkini</h2>
+                        <p class="text-slate-500 mt-2 text-sm max-w-xl">
+                            Pantau pergerakan perjuangan, advokasi kebijakan, baksos, dan program pembinaan intelektual yang digalang oleh kader HPPMI Maros.
+                        </p>
+                    </div>
+
+                    <div class="w-full lg:w-auto flex flex-col sm:flex-row gap-3">
+                        <div class="relative flex-grow sm:flex-grow-0 sm:w-64">
+                            <input type="text" id="news-search" oninput="searchNews()" placeholder="Cari berita..." class="w-full pl-10 pr-4 py-2.5 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-hppmi-green/40 focus:border-hppmi-green">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-slate-400 text-xs"></i>
+                        </div>
+                        <select id="news-cat-select" onchange="filterNewsCategory()" class="px-4 py-2.5 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-hppmi-green/40 bg-white">
+                            <option value="Semua">Semua Kategori</option>
+                            <option value="Pendidikan">Pendidikan</option>
+                            <option value="Sosial & Lingkungan">Sosial & Lingkungan</option>
+                            <option value="Keorganisasian">Keorganisasian</option>
+                            <option value="Advokasi">Advokasi / Kritik</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="featured-news-container" class="mb-12">
+                    <!-- Featured news loaded dynamically -->
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="news-grid">
+                    <!-- News loaded dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: RISET DAERAH & ADVOKASI (IN-DEPTH RESEARCH) -->
+        <section id="section-riset" class="py-24 bg-slate-900 text-white relative overflow-hidden hidden">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(4,120,87,0.15),transparent_50%)] pointer-events-none"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                    <div class="lg:col-span-6 space-y-6">
+                        <span class="text-xs font-bold text-amber-400 tracking-widest uppercase block">Laboratorium Pemikiran</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
+                            Riset Daerah & Pengawalan Kebijakan Publik
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            HPPMI Maros tidak hanya berfungsi sebagai organisasi paguyuban, melainkan juga wadah ilmiah yang melakukan riset sosial, advokasi lingkungan, dan pengembangan kualitas sumber daya pemuda di Kabupaten Maros.
+                        </p>
+                        
+                        <div class="space-y-4 pt-4">
+                            <div class="flex gap-4 items-start">
+                                <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-seedling text-amber-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-100">Ekologi & Advokasi Lingkungan</h4>
+                                    <p class="text-xs text-slate-400 mt-1">Studi berkala LPA HPPMI Maros terhadap krisis sampah di sungai-sungai Maros Baru demi mengamankan pertanian dan tambak warga.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-graduation-cap text-emerald-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-100">Pemetaan Pendidikan Daerah</h4>
+                                    <p class="text-xs text-slate-400 mt-1">Mengidentifikasi rasio kelulusan SMA/MA di Maros untuk memetakan dorongan kuliah melalui sosialisasi PTN intensif di 14 Kecamatan.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6">
+                        <div class="bg-white/5 border border-white/10 backdrop-blur-md rounded-3xl p-6 sm:p-8 space-y-6">
+                            <h3 class="text-lg font-bold text-white border-b border-white/10 pb-3 flex items-center justify-between">
+                                <span>Hasil Riset Utama HPPMI</span>
+                                <i class="fa-solid fa-file-invoice text-emerald-400"></i>
+                            </h3>
+
+                            <div class="p-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/5 hover:border-white/10 transition-all-300">
+                                <div class="flex justify-between items-start mb-2">
+                                    <span class="text-[10px] font-bold text-amber-400 bg-amber-400/10 px-2.5 py-0.5 rounded-full uppercase">Kajian Lingkungan</span>
+                                    <span class="text-xs text-slate-400">Maret 2026</span>
+                                </div>
+                                <h4 class="text-sm font-bold text-slate-100">Analisis Dampak Sampah Sungai Mattirotasi Terhadap Pertanian</h4>
+                                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Menyoroti kegagalan solusi kerja bakti seremonial Pemda dan menawarkan metode TPS Kolaboratif di Maros Baru.</p>
+                                <a href="javascript:void(0)" onclick="openResearchDetail(1)" class="inline-flex items-center text-xs text-emerald-400 font-bold hover:text-emerald-300 mt-3">Baca Kajian <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                            </div>
+
+                            <div class="p-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/5 hover:border-white/10 transition-all-300">
+                                <div class="flex justify-between items-start mb-2">
+                                    <span class="text-[10px] font-bold text-emerald-400 bg-emerald-400/10 px-2.5 py-0.5 rounded-full uppercase">Sosial & Pendidikan</span>
+                                    <span class="text-xs text-slate-400">Januari 2026</span>
+                                </div>
+                                <h4 class="text-sm font-bold text-slate-100">Kesenjangan Akses Informasi PTN Siswa Wilayah Pedalaman Maros</h4>
+                                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Studi kuantitatif terhadap kesiapan mental dan ekonomi 25 sekolah di wilayah pegunungan (Mallawa, Cenrana, Camba) menuju jenjang perkuliahan.</p>
+                                <a href="javascript:void(0)" onclick="openResearchDetail(2)" class="inline-flex items-center text-xs text-emerald-400 font-bold hover:text-emerald-300 mt-3">Baca Kajian <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: PORTAL & DASHBOARD ADMIN (ADMIN SIDE) -->
+        <section id="section-admin" class="py-12 bg-slate-900 text-white min-h-screen hidden relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- LOGIN GATED INTERFACE -->
+                <div id="admin-login-gate" class="max-w-md mx-auto my-16 bg-slate-800 border border-slate-700 rounded-3xl p-8 shadow-2xl">
+                    <div class="text-center space-y-3 mb-6">
+                        <div class="w-16 h-16 bg-red-500/10 text-red-500 rounded-2xl flex items-center justify-center text-2xl mx-auto border border-red-500/20">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h2 class="text-2xl font-black text-white">Portal Keamanan Admin</h2>
+                        <p class="text-xs text-slate-400">Gunakan akun administrator PB HPPMI Maros untuk memoderasi berita dan mengesahkan database anggota.</p>
+                    </div>
+                    
+                    <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1">Username / ID Admin</label>
+                            <input type="text" id="admin-user" required placeholder="Masukkan username" class="w-full px-4 py-2.5 bg-slate-950 border border-slate-700 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-red-500/50 text-white">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1">Kata Sandi (Password)</label>
+                            <input type="password" id="admin-pass" required placeholder="••••••••" class="w-full px-4 py-2.5 bg-slate-950 border border-slate-700 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-red-500/50 text-white">
+                        </div>
+                        <div class="bg-amber-500/10 border border-amber-500/20 rounded-xl p-3 text-xs text-amber-300">
+                            <i class="fa-solid fa-circle-info mr-1.5"></i> Info Demo: Gunakan username <strong>admin</strong> dan password <strong>admin</strong>.
+                        </div>
+                        <button type="submit" class="w-full py-3 bg-gradient-to-r from-red-600 to-amber-600 hover:from-amber-600 hover:to-red-600 text-sm font-bold text-white rounded-xl transition-all-300 shadow-lg shadow-red-950/40">Masuk Sistem Administrasi</button>
+                    </form>
+                </div>
+
+                <!-- MAIN ADMIN DASHBOARD (Hidden initially till login) -->
+                <div id="admin-dashboard-panel" class="hidden space-y-8">
+                    <!-- Dashboard Header -->
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pb-6 border-b border-slate-800">
+                        <div>
+                            <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block">Sistem Manajemen Informasi HPPMI</span>
+                            <h2 class="text-3xl font-black text-white flex items-center gap-3">
+                                <span>Dashboard Pengurus Pusat</span>
+                                <span class="text-xs bg-red-600 text-white px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wider">Super Administrator</span>
+                            </h2>
+                        </div>
+                        <div class="flex gap-3">
+                            <button onclick="logoutAdmin()" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-xl text-xs font-bold text-slate-300 transition-all-300 flex items-center gap-2"><i class="fa-solid fa-sign-out-alt"></i> Keluar Sesi</button>
+                            <button onclick="navigateTo('beranda')" class="px-4 py-2 bg-hppmi-green hover:bg-hppmi-darkgreen rounded-xl text-xs font-bold text-white transition-all-300 flex items-center gap-2"><i class="fa-solid fa-eye"></i> Lihat Situs Utama</button>
+                        </div>
+                    </div>
+
+                    <!-- Statistics Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-slate-800 border border-slate-700/60 p-5 rounded-2xl flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl border border-emerald-500/20"><i class="fa-solid fa-users"></i></div>
+                            <div>
+                                <span class="block text-xs text-slate-400">Pendaftar Anggota</span>
+                                <span id="stat-registrations" class="block text-2xl font-black text-white">0</span>
+                            </div>
+                        </div>
+                        <div class="bg-slate-800 border border-slate-700/60 p-5 rounded-2xl flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl border border-blue-500/20"><i class="fa-solid fa-newspaper"></i></div>
+                            <div>
+                                <span class="block text-xs text-slate-400">Total Berita Rilis</span>
+                                <span id="stat-news" class="block text-2xl font-black text-white">0</span>
+                            </div>
+                        </div>
+                        <div class="bg-slate-800 border border-slate-700/60 p-5 rounded-2xl flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-xl border border-amber-500/20"><i class="fa-solid fa-university"></i></div>
+                            <div>
+                                <span class="block text-xs text-slate-400">Komisariat Aktif</span>
+                                <span id="stat-network" class="block text-2xl font-black text-white">0</span>
+                            </div>
+                        </div>
+                        <div class="bg-slate-800 border border-slate-700/60 p-5 rounded-2xl flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-400 flex items-center justify-center text-xl border border-red-500/20"><i class="fa-solid fa-file-invoice"></i></div>
+                            <div>
+                                <span class="block text-xs text-slate-400">Dokumen Riset</span>
+                                <span id="stat-research" class="block text-2xl font-black text-white">2</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dashboard Tabs -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                        
+                        <!-- Left Panel: Navigation & Registration Moderation -->
+                        <div class="lg:col-span-7 space-y-6">
+                            
+                            <!-- Registration Approvals -->
+                            <div class="bg-slate-800 border border-slate-700 rounded-3xl p-6 space-y-4">
+                                <div class="flex justify-between items-center border-b border-slate-700 pb-3">
+                                    <h3 class="text-md font-bold text-white flex items-center gap-2"><i class="fa-solid fa-id-card text-emerald-400"></i> Antrean Pendaftaran Anggota</h3>
+                                    <span class="text-xs bg-slate-900 border border-slate-700 text-slate-400 px-3 py-1 rounded-full">Moderasi Manual</span>
+                                </div>
+                                
+                                <div id="admin-registrations-list" class="space-y-3 max-h-[400px] overflow-y-auto pr-2">
+                                    <!-- Populated via JS -->
+                                </div>
+                            </div>
+
+                            <!-- News Posts Database list -->
+                            <div class="bg-slate-800 border border-slate-700 rounded-3xl p-6 space-y-4">
+                                <div class="flex justify-between items-center border-b border-slate-700 pb-3">
+                                    <h3 class="text-md font-bold text-white flex items-center gap-2"><i class="fa-solid fa-list-check text-blue-400"></i> Database Berita Terpublikasi</h3>
+                                    <button onclick="prepareNewsForm('new')" class="px-3 py-1 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-bold transition-all-300"><i class="fa-solid fa-plus"></i> Berita Baru</button>
+                                </div>
+
+                                <div id="admin-news-list" class="space-y-3 max-h-[400px] overflow-y-auto pr-2">
+                                    <!-- Populated via JS -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Panel: Creative Studio (Add/Edit News Form) -->
+                        <div class="lg:col-span-5 space-y-6">
+                            <div class="bg-slate-800 border border-slate-700 rounded-3xl p-6 space-y-4 sticky top-24">
+                                <div class="border-b border-slate-700 pb-3 flex justify-between items-center">
+                                    <h3 id="form-news-title" class="text-md font-bold text-white flex items-center gap-2"><i class="fa-solid fa-file-pen text-amber-400"></i> Rilis Berita Intelektual</h3>
+                                    <button onclick="resetNewsForm()" class="text-xs text-slate-400 hover:text-white">Reset Form</button>
+                                </div>
+
+                                <form id="news-publish-form" onsubmit="handleNewsPublish(event)" class="space-y-4 text-xs">
+                                    <input type="hidden" id="form-news-id" value="">
+                                    <div>
+                                        <label class="block font-bold text-slate-300 uppercase tracking-wider mb-1">Judul Berita</label>
+                                        <input type="text" id="form-title" required placeholder="Contoh: HPPMI Gelar Bakti Sosial Kebersihan..." class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-xl text-white focus:outline-none focus:ring-1 focus:ring-emerald-500">
+                                    </div>
+                                    <div class="grid grid-cols-2 gap-3">
+                                        <div>
+                                            <label class="block font-bold text-slate-300 uppercase tracking-wider mb-1">Kategori Berita</label>
+                                            <select id="form-category" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-xl text-white focus:outline-none focus:ring-1 focus:ring-emerald-500">
+                                                <option value="Keorganisasian">Keorganisasian</option>
+                                                <option value="Pendidikan">Pendidikan</option>
+                                                <option value="Sosial & Lingkungan">Sosial & Lingkungan</option>
+                                                <option value="Advokasi">Advokasi</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label class="block font-bold text-slate-300 uppercase tracking-wider mb-1">Penulis (Author)</label>
+                                            <input type="text" id="form-author" required placeholder="Humas PB HPPMI" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-xl text-white focus:outline-none focus:ring-1 focus:ring-emerald-500">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <label class="block font-bold text-slate-300 uppercase tracking-wider mb-1">Ringkasan Singkat (Summary)</label>
+                                        <textarea id="form-summary" rows="2" required placeholder="Tulis deskripsi pendek untuk halaman utama..." class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-xl text-white focus:outline-none focus:ring-1 focus:ring-emerald-500"></textarea>
+                                    </div>
+                                    <div>
+                                        <label class="block font-bold text-slate-300 uppercase tracking-wider mb-1">Isi Berita Lengkap (HTML Support)</label>
+                                        <textarea id="form-content" rows="6" required placeholder="<p>Masukkan konten berita Anda di sini...</p>" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-xl text-white font-mono focus:outline-none focus:ring-1 focus:ring-emerald-500"></textarea>
+                                    </div>
+                                    <div>
+                                        <label class="block font-bold text-slate-300 uppercase tracking-wider mb-1">URL Gambar Cover</label>
+                                        <input type="text" id="form-img" placeholder="Meringankan beban gambar dengan URL" class="w-full px-3 py-2 bg-slate-900 border border-slate-700 rounded-xl text-white focus:outline-none focus:ring-1 focus:ring-emerald-500">
+                                    </div>
+                                    <button type="submit" id="btn-submit-news" class="w-full py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition-all-300">Terbitkan Berita & Update Google Sitemap</button>
+                                </form>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="bg-slate-950 text-slate-300 pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-12 border-b border-white/10">
+                <!-- Branding and bio -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-700 flex items-center justify-center text-white shadow-md">
+                            <i class="fa-solid fa-shield-halved text-2xl text-amber-400"></i>
+                        </div>
+                        <div>
+                            <span class="block text-xl font-extrabold text-white leading-none">HPPMI MAROS</span>
+                            <span class="block text-[10px] font-bold text-hppmi-gold tracking-widest uppercase mt-0.5">Butta Salewangang</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+                        Himpunan Pemuda Pelajar Mahasiswa Indonesia (HPPMI) Maros adalah organisasi pengaderan pemuda terpercaya di Kabupaten Maros sejak 1963.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://facebook.com" target="_blank" class="w-9 h-9 rounded-full bg-white/5 hover:bg-hppmi-green hover:text-white flex items-center justify-center border border-white/10 transition-all-300 text-sm"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="w-9 h-9 rounded-full bg-white/5 hover:bg-hppmi-green hover:text-white flex items-center justify-center border border-white/10 transition-all-300 text-sm"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="w-9 h-9 rounded-full bg-white/5 hover:bg-hppmi-green hover:text-white flex items-center justify-center border border-white/10 transition-all-300 text-sm"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="mailto:pbhppmimaros@gmail.com" class="w-9 h-9 rounded-full bg-white/5 hover:bg-hppmi-green hover:text-white flex items-center justify-center border border-white/10 transition-all-300 text-sm"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <!-- Strategic links -->
+                <div class="lg:col-span-3 space-y-4">
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-white">Tautan Cepat</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="javascript:void(0)" onclick="navigateTo('beranda')" class="text-slate-400 hover:text-white transition-all-300 flex items-center"><i class="fa-solid fa-chevron-right text-[10px] mr-2"></i> Beranda Utama</a></li>
+                        <li><a href="javascript:void(0)" onclick="navigateTo('tentang')" class="text-slate-400 hover:text-white transition-all-300 flex items-center"><i class="fa-solid fa-chevron-right text-[10px] mr-2"></i> Profil Lengkap</a></li>
+                        <li><a href="javascript:void(0)" onclick="navigateTo('komisariat')" class="text-slate-400 hover:text-white transition-all-300 flex items-center"><i class="fa-solid fa-chevron-right text-[10px] mr-2"></i> Komisariat & Cabang</a></li>
+                        <li><a href="javascript:void(0)" onclick="navigateTo('berita')" class="text-slate-400 hover:text-white transition-all-300 flex items-center"><i class="fa-solid fa-chevron-right text-[10px] mr-2"></i> Berita Daerah</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kontak & Kantor -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-white">Alamat Sekretariat</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        <i class="fa-solid fa-location-dot text-emerald-500 mr-2"></i> Jl. Cempaka No. 89, Kelurahan Baju Bodoa, Kecamatan Maros Baru, Kabupaten Maros, Sulawesi Selatan, Indonesia 90515.
+                    </p>
+                    <p class="text-slate-400 text-sm">
+                        <i class="fa-solid fa-phone text-emerald-500 mr-2"></i> +62 821-4432-xxxx (PB HPPMI)
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>&copy; 2026 Himpunan Pemuda Pelajar Mahasiswa Indonesia (HPPMI) Maros. All Rights Reserved.</p>
+                <p>Dikembangkan oleh Intelektual Muda HPPMI Maros &bull; Butta Salewangang</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: JOIN REGISTRATION MODAL -->
+    <div id="join-modal" class="fixed inset-0 z-50 overflow-y-auto hidden">
+        <div class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity" onclick="closeJoinModal()"></div>
+        <div class="flex min-h-full items-center justify-center p-4 text-center sm:p-0 relative z-10">
+            <div class="relative transform overflow-hidden rounded-2xl bg-white text-left shadow-2xl transition-all sm:my-8 sm:w-full sm:max-w-lg border border-slate-100">
+                <div class="bg-gradient-to-r from-hppmi-green to-emerald-800 px-6 py-5 flex items-center justify-between text-white">
+                    <h3 class="font-extrabold text-lg flex items-center"><i class="fa-solid fa-user-plus mr-2.5"></i> Formulir Gabung Anggota</h3>
+                    <button onclick="closeJoinModal()" class="text-white/80 hover:text-white transition-all-300"><i class="fa-solid fa-xmark text-lg"></i></button>
+                </div>
+                
+                <form id="join-form" onsubmit="handleJoinSubmit(event)" class="p-6 space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Nama Lengkap</label>
+                        <input type="text" id="reg-name" required class="w-full px-3.5 py-2 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-hppmi-green/40">
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Pekerjaan / Status</label>
+                            <select id="reg-status" required class="w-full px-3.5 py-2 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-hppmi-green/40">
+                                <option value="Mahasiswa">Mahasiswa</option>
+                                <option value="Pelajar">Pelajar</option>
+                                <option value="Pemuda">Pemuda Umum</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Asal Kecamatan</label>
+                            <select id="reg-subdistrict" required class="w-full px-3.5 py-2 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-hppmi-green/40">
+                                <option value="Turikale">Turikale</option>
+                                <option value="Maros Baru">Maros Baru</option>
+                                <option value="Cenrana">Cenrana</option>
+                                <option value="Bantimurung">Bantimurung</option>
+                                <option value="Simbang">Simbang</option>
+                                <option value="Camba">Camba</option>
+                                <option value="Mallawa">Mallawa</option>
+                                <option value="Lau">Lau</option>
+                                <option value="Bontoa">Bontoa</option>
+                                <option value="Mandai">Mandai</option>
+                                <option value="Tanralili">Tanralili</option>
+                                <option value="Tompobulu">Tompobulu</option>
+                                <option value="Moncongloe">Moncongloe</option>
+                                <option value="Marusu">Marusu</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Instansi / Kampus</label>
+                        <input type="text" id="reg-campus" placeholder="Misal: UNM, UINAM, UNHAS, SMA 1 Maros" required class="w-full px-3.5 py-2 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-hppmi-green/40">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Nomor WhatsApp</label>
+                        <input type="tel" id="reg-phone" placeholder="08xxxxxxxxxx" required class="w-full px-3.5 py-2 rounded-xl text-sm border border-slate-200 focus:outline-none focus:ring-2 focus:ring-hppmi-green/40">
+                    </div>
+                    <div class="pt-2">
+                        <button type="submit" class="w-full py-3 text-sm font-bold text-white bg-hppmi-green hover:bg-hppmi-darkgreen rounded-xl transition-all-300 shadow-md">Kirim Formulir Pendaftaran</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: NEWS READING DETAILS MODAL -->
+    <div id="read-modal" class="fixed inset-0 z-50 overflow-y-auto hidden">
+        <div class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm" onclick="closeReadModal()"></div>
+        <div class="flex min-h-full items-center justify-center p-4 text-center sm:p-0 relative z-10">
+            <div class="relative transform overflow-hidden rounded-2xl bg-white text-left shadow-2xl transition-all sm:my-8 sm:w-full sm:max-w-3xl border border-slate-100 max-h-[90vh] flex flex-col">
+                <div class="overflow-y-auto p-6 sm:p-8 space-y-6 flex-grow" id="read-modal-body">
+                    <!-- Loaded via JS -->
+                </div>
+                <div class="bg-slate-50 px-6 py-4 border-t border-slate-150 flex items-center justify-between">
+                    <span class="text-xs text-slate-500">HPPMI Maros News Portal &bull; Butta Salewangang</span>
+                    <button onclick="closeReadModal()" class="px-5 py-2 text-xs font-bold text-slate-700 hover:text-slate-900 bg-slate-200 hover:bg-slate-300 rounded-xl transition-all-300">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CUSTOM TOAST ALERT SYSTEM -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-10 opacity-0 transition-all duration-300 max-w-sm w-full bg-slate-900 text-white p-4 rounded-2xl shadow-2xl flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center text-white flex-shrink-0" id="toast-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+        <div class="flex-grow">
+            <p class="text-xs font-bold" id="toast-title">Sukses</p>
+            <p class="text-[11px] text-slate-400 mt-0.5" id="toast-message">Proses berhasil.</p>
+        </div>
+    </div>
+
+    <!-- DATABASE & CONTROLLER ENGINE -->
+    <script>
+        // Check if admin is currently authenticated in session
+        let isAdminAuthenticated = false;
+
+        // --- REAL RESEARCHED DATA STORAGE (STATE) ---
+        const hp_data = {
+            network: [
+                { id: 1, name: "Komisariat UNM", sub: "Universitas Negeri Makassar", type: "kampus", icon: "fa-university", desc: "Komisariat aktif yang rutin menyelenggarakan sosialisasi perguruan tinggi untuk mengedukasi ribuan siswa di 25 SMA/MA di Kabupaten Maros." },
+                { id: 2, name: "Komisariat UIN Alauddin", sub: "Makassar", type: "kampus", icon: "fa-graduation-cap", desc: "Fokus pada pengabdian sosial dan keagamaan. Baru saja menyelenggarakan baksos kesehatan dan pendidikan di Desa Cenrana Baru." },
+                { id: 3, name: "Komisariat UNHAS", sub: "Universitas Hasanuddin", type: "kampus", icon: "fa-book-open", desc: "Menjadi lumbung kajian riset, strategi pemikiran, dan pengawalan akademis terhadap tata kelola pemerintahan daerah Maros." },
+                { id: 4, name: "Komisariat Turikale", sub: "Kecamatan Turikale", type: "kecamatan", icon: "fa-building-columns", desc: "Pengurus tingkat kecamatan di jantung ibu kota Kabupaten Maros. Aktif mengawal aspirasi pemuda perkotaan." },
+                { id: 5, name: "Komisariat Cenrana", sub: "Kecamatan Cenrana", type: "kecamatan", icon: "fa-mountain-sun", desc: "Wilayah dataran tinggi Maros. Aktif di sektor pengabdian masyarakat terpencil dan peningkatan fasilitas literasi desa." },
+                { id: 6, name: "LPA HPPMI Maros", sub: "Lembaga Penyelamat Alam", type: "otonom", icon: "fa-leaf", desc: "Badan otonom khusus penanganan kelestarian alam dan lingkungan hidup. Penggerak kritik taktis sampah sungai dan isu ekologi." }
+            ],
+
+            news: [
+                {
+                    id: 1,
+                    title: "LPA HPPMI Maros Menilai Kerja Bakti Pemda Maros Belum Menyentuh Akar Masalah Sampah",
+                    summary: "Kegiatan serentak pembersih sampah di 29 lokasi oleh Pemkab dinilai hanya seremonial tanpa menyentuh esensi masalah sampah kiriman di sungai Desa Mattirotasi.",
+                    content: `<p class="mb-4"><strong>MAROS, FARSA.ID</strong> — Pada Jum'at, Pemerintah Kabupaten Maros menggelar kegiatan kerja bakti secara serentak di 29 lokasi. Kegiatan ini melibatkan berbagai unsur, mulai dari Organisasi Perangkat Daerah (OPD), Aparatur Sipil Negara (ASN), hingga petugas kebersihan.</p>
+                             <p class="mb-4">Namun, Lembaga Penyelamat Alam (LPA) HPPMI Maros memberikan kritik yang mendalam. Mereka menilai bahwa kerja bakti massal ini belum menyentuh akar permasalahan yang sesungguhnya dialami oleh masyarakat pesisir di Desa Mattirotasi, Kecamatan Maros Baru.</p>
+                             <p class="mb-4">Ketua LPA HPPMI Maros menyatakan bahwa wilayah ini terus mengalami pencemaran akibat sampah kiriman yang terbawa arus sungai dan berdampak langsung pada sistem irigasi persawahan warga. Warga mengeluhkan air yang tercemar ini mengalir langsung ke sawah dan tambak mereka, yang hasilnya dikonsumsi secara massal oleh masyarakat setempat.</p>
+                             <p class="mb-4">"Sampah kiriman di sungai tidak pernah benar-benar habis. Air yang tercemar mengalir ke sawah dan tambak kami. Kami meyakini bahwa upaya penanganan sampah di Kabupaten Maros akan lebih efektif jika dilakukan secara kolaboratif, transparan, dan berorientasi pada kebutuhan nyata masyarakat di lapangan, bukan sekadar agenda kebersihan seremonial temporer," ungkap perwakilan warga dan relawan HPPMI.</p>`,
+                    category: "Advokasi",
+                    date: "27 Maret 2026",
+                    author: "Divisi Advokasi LPA",
+                    img: "https://placehold.co/800/064e3b/ffffff?text=LPA+HPPMI+Maros+Advokasi",
+                    readTime: "4 menit baca",
+                    featured: true,
+                    comments: [
+                        { name: "Andi Syarif", date: "28 Mar 2026", text: "Sangat setuju! Di Mattirotasi memang sampahnya musiman dan butuh solusi jangka panjang berupa TPS integratif." },
+                        { name: "Irwan", date: "29 Mar 2026", text: "Maju terus LPA HPPMI Maros, suarakan kebenaran lingkungan demi petani Maros!" }
+                    ]
+                },
+                {
+                    id: 2,
+                    title: "Jelajahi Milad Komisariat, HPPMI Maros UIN Alauddin Gelar Bakti Sosial di Cenrana",
+                    summary: "Dalam menyambut hari lahir komisariat, kader HPPMI UINAM turun langsung mengajar di SD Inpres 184 Tanete dan menyediakan pelayanan kesehatan gratis bagi masyarakat.",
+                    content: `<p class="mb-4"><strong>MAROS, WASHILAH</strong> — Menjelang peringatan Milad, Himpunan Pemuda Pelajar Mahasiswa Indonesia (HPPMI) Maros Komisariat UIN Alauddin Makassar menggelar Bakti Sosial di Dusun Tanete, Desa Cenrana Baru, Kecamatan Cenrana, Kabupaten Maros.</p>
+                             <p class="mb-4">Kegiatan pengabdian ini menyasar dua sektor penting: pendidikan di SD Inpres 184 Tanete dan pelayanan kesehatan gratis serta pemberian obat yang berkolaborasi dengan UPT Puskesmas Cenrana.</p>
+                             <p class="mb-4">Ketua Umum HPPMI Maros Komisariat UIN Alauddin, Salsabilah, menyampaikan bahwa kegiatan ini menjadi salah satu aksi nyata yang diberikan oleh HPPMI kepada masyarakat Maros.</p>
+                             <p class="mb-4">"Kami ingin menyambut Milad bukan dengan kegiatan seremonial internal saja, tetapi dengan aksi yang benar-benar dirasakan langsung manfaatnya oleh masyarakat pedesaan. Di sinilah jati diri mahasiswa diuji," tegas Salsabilah.</p>`,
+                    category: "Sosial & Lingkungan",
+                    date: "27 Juni 2026",
+                    author: "Salsabilah",
+                    img: "https://placehold.co/600x400/0f766e/ffffff?text=Baksos+HPPMI+UINAM",
+                    readTime: "3 menit baca",
+                    featured: false,
+                    comments: []
+                },
+                {
+                    id: 3,
+                    title: "Dorong Minat Kuliah Pemuda, HPPMI Maros KOM UNM Sukses Gelar Sosialisasi PTN di 25 Sekolah",
+                    summary: "Melalui program unggulan daerah, Komisariat UNM berkeliling memberikan pembekalan UTBK, beasiswa KIP Kuliah, dan motivasi berlanjut ke pendidikan tinggi.",
+                    content: `<p class="mb-4"><strong>MAROS, PROFESI UNM</strong> — HPPMI Maros Komisariat Universitas Negeri Makassar kembali menunjukkan komitmennya di bidang peningkatan indeks pembangunan manusia dengan melaksanakan sosialisasi Perguruan Tinggi Negeri (PTN) secara berkala di 25 SMA/MA di Kabupaten Maros.</p>
+                             <p class="mb-4">Tim sosialisasi menyisir sekolah-sekolah di wilayah pedalaman hingga perkotaan untuk menyebarkan informasi mengenai mekanisme seleksi SNBP, SNBT, jalur Mandiri, serta penyuluhan bantuan dana KIP Kuliah.</p>
+                             <p class="mb-4">"Banyak pelajar di daerah pelosok Maros yang sebenarnya cerdas, tetapi minim akses informasi perkuliahan. Melalui gerakan ini, kami membantu memetakan dan mengawal adik-adik agar percaya diri melanjutkan studi ke kampus negeri," ujar perwakilan panitia.</p>`,
+                    category: "Pendidikan",
+                    date: "12 Januari 2026",
+                    author: "Pengurus KOM UNM",
+                    img: "https://placehold.co/600x400/0284c7/ffffff?text=Sosialisasi+PTN+UNM",
+                    readTime: "3 menit baca",
+                    featured: false,
+                    comments: []
+                },
+                {
+                    id: 4,
+                    title: "Bupati Chaidir Syam Resmikan Gedung Sekretariat Baru HPPMI Maros pada Peringatan Milad Ke-62",
+                    summary: "Gedung baru di Jalan Cempaka resmi menjadi pusat perumusan gagasan dan sekretariat induk PB HPPMI Maros untuk menggerakkan ribuan kader aktif.",
+                    content: `<p class="mb-4"><strong>MAROS, POLDA SULSEL</strong> — Kapolres Maros AKBP Douglas Mahendrajaya turut menghadiri perayaan Milad ke-62 HPPMI Maros sekaligus peresmian gedung sekretariat baru yang terletak di Jalan Cempaka No. 89, Kelurahan Baju Bodoa, Kecamatan Maros Baru.</p>
+                             <p class="mb-4">Gedung representatif tersebut diresmikan langsung secara simbolis oleh Bupati Maros Dr. H.A.S. Chaidir Syam, S.IP., M.H. Kehadiran sekretariat baru ini diharapkan menjadi mercusuar ide dan laboratorium kaderisasi pemuda daerah.</p>
+                             <p class="mb-4">Dalam pidatonya, Bupati Chaidir Syam mengapresiasi sumbangsih historis HPPMI Maros. "HPPMI Maros telah menjadi rumah besar para pemimpin Maros dari dekade ke dekade. Jagalah kebersamaan ini demi Butta Salewangang yang sejahtera," tuturnya.</p>`,
+                    category: "Keorganisasian",
+                    date: "10 November 2025",
+                    author: "Humas PB HPPMI",
+                    img: "https://placehold.co/600x400/b45309/ffffff?text=Milad+62+Sekretariat+Baru",
+                    readTime: "5 menit baca",
+                    featured: false,
+                    comments: []
+                }
+            ],
+
+            research: {
+                1: {
+                    title: "Kajian Lingkungan: Solusi Pengelolaan Sampah Kolaboratif Mattirotasi",
+                    author: "Lembaga Penyelamat Alam (LPA) HPPMI Maros",
+                    date: "Maret 2026",
+                    fullText: `<p class="mb-4"><strong>Latar Belakang:</strong> Desa Mattirotasi menghadapi penumpukan sampah kiriman konstan dari wilayah hulu sungai Maros Baru yang merusak kualitas air irigasi pertanian dan tambak.</p>
+                               <p class="mb-4"><strong>Metodologi:</strong> Pengambilan sampel air dan wawancara kualitatif terhadap 40 petani/petambak lokal.</p>
+                               <p class="mb-4"><strong>Temuan Utama:</strong> Partisipasi warga tinggi tetapi terhambat tiadanya Tempat Pembuangan Sementara (TPS) dan armada angkut terjadwal dari Dinas Kebersihan. Kerja bakti seremonial bulanan hanya memindahkan masalah temporer.</p>
+                               <p class="mb-4"><strong>Rekomendasi HPPMI:</strong> 1) Pendirian TPS 3R skala desa, 2) Penyusunan Perdes pengelolaan sampah kolaboratif, 3) Penyediaan 1 unit armada bak sampah khusus Maros Baru.</p>`
+                },
+                2: {
+                    title: "Pemetaan Kesenjangan Akses Informasi Perguruan Tinggi Siswa Pedalaman",
+                    author: "Departemen Pendidikan PB HPPMI Maros",
+                    date: "Januari 2026",
+                    fullText: `<p class="mb-4"><strong>Latar Belakang:</strong> Daerah pegunungan seperti Mallawa dan Tompobulu mencatatkan persentase pendaftaran PTN terendah di Maros.</p>
+                               <p class="mb-4"><strong>Metodologi:</strong> Kuesioner tersebar di 25 sekolah menengah atas di Kabupaten Maros.</p>
+                               <p class="mb-4"><strong>Temuan Utama:</strong> 72% siswa di daerah pelosok tidak mengetahui mekanisme pendaftaran beasiswa KIP Kuliah secara daring, dan mayoritas terkendala jangkauan sinyal internet untuk pendaftaran portal SNPMB.</p>
+                               <p class="mb-4"><strong>Solusi Implementatif:</strong> HPPMI Maros mendirikan "Pojok Pintar Digital" di setiap kecamatan luar kota dan melakukan pendampingan pendaftaran universitas terpadu secara gratis.</p>`
+                }
+            },
+
+            // Mock list for Admin to manage registration workflow
+            registrations: [
+                { id: 101, name: "Reza Mahendra", status: "Mahasiswa", subdistrict: "Turikale", campus: "Universitas Hasanuddin", phone: "08215543xxxx", date: "06 Juli 2026", approved: "pending" },
+                { id: 102, name: "Fitriani S.", status: "Pelajar", subdistrict: "Camba", campus: "SMA Negeri 1 Maros", phone: "08134455xxxx", date: "05 Juli 2026", approved: "approved" },
+                { id: 103, name: "Achmad Nur", status: "Mahasiswa", subdistrict: "Maros Baru", campus: "Universitas Negeri Makassar", phone: "08529988xxxx", date: "04 Juli 2026", approved: "rejected" }
+            ]
+        };
+
+        // --- STREAMING_CHUNK: Managing routing and views dynamically ---
+        // --- NAVIGATION CONTROLLER ---
+        function navigateTo(targetSection) {
+            const sections = ['beranda', 'tentang', 'komisariat', 'berita', 'riset', 'admin'];
+            sections.forEach(sec => {
+                const el = document.getElementById(`section-${sec}`);
+                if (el) el.classList.add('hidden');
+                
+                const navLink = document.getElementById(`nav-${sec}`);
+                if (navLink) {
+                    navLink.classList.remove('text-hppmi-green', 'font-extrabold', 'border-b-2', 'border-hppmi-green');
+                    navLink.classList.add('text-slate-600', 'font-semibold');
+                }
+            });
+
+            const targetEl = document.getElementById(`section-${targetSection}`);
+            if (targetEl) {
+                targetEl.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+
+            const activeNav = document.getElementById(`nav-${targetSection}`);
+            if (activeNav) {
+                activeNav.classList.remove('text-slate-600', 'font-semibold');
+                if (targetSection === 'admin') {
+                    activeNav.classList.add('text-red-500', 'font-bold');
+                } else {
+                    activeNav.classList.add('text-hppmi-green', 'font-extrabold');
+                }
+            }
+
+            const mobMenu = document.getElementById('mobile-menu');
+            if (mobMenu) mobMenu.classList.add('hidden');
+
+            // Hook layout refreshes on specific sections
+            if (targetSection === 'admin') {
+                updateAdminView();
+            } else if (targetSection === 'berita') {
+                renderNews();
+            } else if (targetSection === 'komisariat') {
+                loadNetwork('all');
+            }
+        }
+
+        // --- MOBILE MENU ---
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.className = "fa-solid fa-xmark text-xl";
+            } else {
+                menu.classList.add('hidden');
+                icon.className = "fa-solid fa-bars text-xl";
+            }
+        }
+
+        // --- TAB SWITCHER (VISI/MISI) ---
+        function switchTab(tab) {
+            const visiBtn = document.getElementById('tab-visi-btn');
+            const misiBtn = document.getElementById('tab-misi-btn');
+            const visiCont = document.getElementById('tab-visi-content');
+            const misiCont = document.getElementById('tab-misi-content');
+
+            if (tab === 'visi') {
+                visiBtn.className = "text-sm font-bold pb-2 border-b-2 border-hppmi-green text-hppmi-green transition-all-300";
+                misiBtn.className = "text-sm font-semibold pb-2 text-slate-500 hover:text-slate-800 transition-all-300";
+                visiCont.classList.remove('hidden');
+                misiCont.classList.add('hidden');
+            } else {
+                misiBtn.className = "text-sm font-bold pb-2 border-b-2 border-hppmi-green text-hppmi-green transition-all-300";
+                visiBtn.className = "text-sm font-semibold pb-2 text-slate-500 hover:text-slate-800 transition-all-300";
+                misiCont.classList.remove('hidden');
+                visiCont.classList.add('hidden');
+            }
+        }
+
+        // --- STREAMING_CHUNK: Managing network loading & filters ---
+        // --- NETWORK LOADER & FILTER ---
+        function loadNetwork(filterType = 'all') {
+            const grid = document.getElementById('network-grid');
+            grid.innerHTML = '';
+
+            const filtered = filterType === 'all' 
+                ? hp_data.network 
+                : hp_data.network.filter(item => item.type === filterType);
+
+            filtered.forEach(item => {
+                const card = `
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-hppmi-green flex items-center justify-center text-xl mb-5 border border-emerald-100">
+                                <i class="fa-solid ${item.icon}"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900">${item.name}</h3>
+                            <span class="text-xs font-semibold text-hppmi-gold uppercase tracking-wider block mt-0.5">${item.sub}</span>
+                            <p class="text-slate-500 text-xs sm:text-sm mt-3 leading-relaxed">${item.desc}</p>
+                        </div>
+                        <div class="pt-5 mt-5 border-t border-slate-100 flex justify-between items-center text-xs">
+                            <span class="text-slate-400 capitalize"><i class="fa-solid fa-tag mr-1 text-[10px]"></i> ${item.type}</span>
+                            <button onclick="openJoinModal()" class="text-hppmi-green font-bold hover:text-hppmi-darkgreen flex items-center gap-1">Gabung <i class="fa-solid fa-chevron-right text-[9px]"></i></button>
+                        </div>
+                    </div>
+                `;
+                grid.innerHTML += card;
+            });
+        }
+
+        function filterNetwork(type) {
+            const buttons = ['all', 'kampus', 'kecamatan', 'otonom'];
+            buttons.forEach(b => {
+                const el = document.getElementById(`net-btn-${b}`);
+                if (b === type) {
+                    el.className = "px-5 py-2.5 text-xs font-bold rounded-xl bg-hppmi-green text-white shadow-md shadow-hppmi-green/10 whitespace-nowrap";
+                } else {
+                    el.className = "px-5 py-2.5 text-xs font-bold rounded-xl bg-white text-slate-600 hover:bg-slate-100 whitespace-nowrap";
+                }
+            });
+            loadNetwork(type);
+        }
+
+        // --- NEWS PORTAL ENGINE ---
+        function renderNews(filteredNewsList = null) {
+            const list = filteredNewsList || hp_data.news;
+            
+            const featuredContainer = document.getElementById('featured-news-container');
+            const featuredNews = list.find(n => n.featured);
+
+            if (featuredNews && !filteredNewsList) {
+                featuredContainer.innerHTML = `
+                    <div class="bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 grid grid-cols-1 lg:grid-cols-12 cursor-pointer" onclick="openReadModal(${featuredNews.id})">
+                        <div class="lg:col-span-7 h-64 lg:h-auto overflow-hidden relative bg-emerald-950 flex items-center justify-center">
+                            <img src="${featuredNews.img}" class="w-full h-full object-cover transform hover:scale-102 transition-all duration-500" alt="Featured News" onerror="this.src='https://placehold.co/800x450/064e3b/ffffff?text=LPA+HPPMI+Maros+Advokasi'">
+                            <span class="absolute top-4 left-4 bg-amber-500 text-white text-[10px] font-extrabold tracking-wider px-3.5 py-1 rounded-full uppercase shadow">Eksklusif Utama</span>
+                        </div>
+                        <div class="lg:col-span-5 p-6 sm:p-10 flex flex-col justify-between space-y-6">
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-3 text-xs">
+                                    <span class="px-3 py-1 bg-hppmi-lightgreen text-hppmi-darkgreen font-bold rounded-full">${featuredNews.category}</span>
+                                    <span class="text-slate-400 font-medium">${featuredNews.date}</span>
+                                </div>
+                                <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 hover:text-hppmi-green transition-all-300">${featuredNews.title}</h3>
+                                <p class="text-slate-500 text-sm leading-relaxed line-clamp-3">${featuredNews.summary}</p>
+                            </div>
+                            <div class="flex items-center justify-between pt-4 border-t border-slate-200/60 text-xs">
+                                <span class="text-slate-500 font-semibold"><i class="fa-solid fa-user-edit text-slate-400 mr-1.5"></i> Oleh: ${featuredNews.author}</span>
+                                <span class="text-hppmi-green font-bold flex items-center gap-1">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            } else if (!filteredNewsList) {
+                featuredContainer.innerHTML = '';
+            }
+
+            const grid = document.getElementById('news-grid');
+            grid.innerHTML = '';
+
+            const regularNews = list.filter(n => !n.featured || filteredNewsList);
+            
+            if (regularNews.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-3 text-center py-12 text-slate-400">
+                        <i class="fa-solid fa-circle-question text-4xl mb-3"></i>
+                        <p class="text-sm">Tidak ditemukan berita yang cocok dengan kriteria pencarian Anda.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            regularNews.forEach(item => {
+                const card = `
+                    <div class="bg-white rounded-2xl border border-slate-200/60 overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col cursor-pointer" onclick="openReadModal(${item.id})">
+                        <div class="h-48 overflow-hidden relative bg-emerald-950 flex items-center justify-center">
+                            <img src="${item.img}" class="w-full h-full object-cover" alt="News Cover" onerror="this.src='https://placehold.co/600x400/0f766e/ffffff?text=HPPMI+Maros'">
+                            <span class="absolute bottom-3 left-3 bg-white/90 backdrop-blur-sm text-slate-800 text-[10px] font-bold px-2.5 py-1 rounded-lg"><i class="fa-regular fa-clock mr-1"></i> ${item.readTime}</span>
+                        </div>
+                        <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+                            <div class="space-y-2.5">
+                                <div class="flex items-center gap-2 text-[11px]">
+                                    <span class="text-hppmi-green font-bold uppercase tracking-wider">${item.category}</span>
+                                    <span class="text-slate-300">&bull;</span>
+                                    <span class="text-slate-400 font-semibold">${item.date}</span>
+                                </div>
+                                <h4 class="font-bold text-slate-900 leading-snug line-clamp-2 hover:text-hppmi-green transition-all-300">${item.title}</h4>
+                                <p class="text-slate-500 text-xs sm:text-sm line-clamp-3 leading-relaxed">${item.summary}</p>
+                            </div>
+                            <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-400">
+                                <span><i class="fa-regular fa-user mr-1"></i> ${item.author}</span>
+                                <span class="text-hppmi-green font-bold flex items-center gap-1">Kaji Berita <i class="fa-solid fa-chevron-right text-[8px]"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                grid.innerHTML += card;
+            });
+        }
+
+        // Filter news by categories select
+        function filterNewsCategory() {
+            const val = document.getElementById('news-cat-select').value;
+            if (val === 'Semua') {
+                renderNews();
+            } else {
+                const filtered = hp_data.news.filter(n => n.category === val);
+                renderNews(filtered);
+            }
+        }
+
+        // Search news input
+        function searchNews() {
+            const query = document.getElementById('news-search').value.toLowerCase();
+            const filtered = hp_data.news.filter(n => 
+                n.title.toLowerCase().includes(query) || 
+                n.summary.toLowerCase().includes(query) ||
+                n.category.toLowerCase().includes(query)
+            );
+            renderNews(filtered);
+        }
+
+        // --- STREAMING_CHUNK: Constructing detail modals and interactive comment system ---
+        // --- READ NEWS IN-DEPTH MODAL ---
+        let currentOpenArticleId = null;
+        function openReadModal(id) {
+            currentOpenArticleId = id;
+            const article = hp_data.news.find(n => n.id === id);
+            if (!article) return;
+
+            const modal = document.getElementById('read-modal');
+            const body = document.getElementById('read-modal-body');
+
+            let commentsHtml = '';
+            if (article.comments && article.comments.length > 0) {
+                article.comments.forEach(com => {
+                    commentsHtml += `
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 space-y-1 text-xs">
+                            <div class="flex justify-between font-bold text-slate-800">
+                                <span>${com.name}</span>
+                                <span class="text-slate-400 font-normal">${com.date}</span>
+                            </div>
+                            <p class="text-slate-600 leading-relaxed">${com.text}</p>
+                        </div>
+                    `;
+                });
+            } else {
+                commentsHtml = `<p class="text-xs text-slate-400 italic">Belum ada tanggapan untuk artikel ini. Jadilah yang pertama memberikan respon kritis!</p>`;
+            }
+
+            body.innerHTML = `
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between text-xs text-slate-400">
+                        <span class="px-3 py-1 bg-hppmi-lightgreen text-hppmi-darkgreen font-bold rounded-full uppercase tracking-wider">${article.category}</span>
+                        <span>Diterbitkan: ${article.date}</span>
+                    </div>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-tight">${article.title}</h2>
+                    <div class="flex items-center gap-3 text-xs text-slate-500 pb-2 border-b border-slate-100">
+                        <span><i class="fa-regular fa-user mr-1"></i> Penulis: <strong>${article.author}</strong></span>
+                        <span>&bull;</span>
+                        <span><i class="fa-regular fa-clock mr-1"></i> Waktu Baca: ${article.readTime}</span>
+                    </div>
+                </div>
+
+                <div class="bg-emerald-50/50 border border-emerald-100/60 p-4 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3 my-4">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-lg bg-emerald-100 text-hppmi-green flex items-center justify-center text-sm">
+                            <i class="fa-solid fa-share-nodes"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-slate-800 leading-none">Bagikan Kabar Ini</p>
+                            <p class="text-[10px] text-slate-500 mt-1">Ajak pemuda Butta Salewangang berdiskusi</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5">
+                        <button onclick="shareNewsItem('whatsapp', ${article.id})" class="flex items-center justify-center gap-1.5 px-3 py-1.5 bg-emerald-500 hover:bg-emerald-600 text-white rounded-xl text-xs font-bold transition-all-300 shadow-md shadow-emerald-500/10 hover:shadow-lg">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp
+                        </button>
+                        <button onclick="shareNewsItem('facebook', ${article.id})" class="flex items-center justify-center gap-1.5 px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition-all-300 shadow-md shadow-blue-500/10 hover:shadow-lg">
+                            <i class="fa-brands fa-facebook-f text-sm"></i> Facebook
+                        </button>
+                        <button onclick="shareNewsItem('twitter', ${article.id})" class="flex items-center justify-center gap-1.5 px-3 py-1.5 bg-slate-950 hover:bg-black text-white rounded-xl text-xs font-bold transition-all-300 shadow-md shadow-slate-950/10 hover:shadow-lg">
+                            <i class="fa-brands fa-x-twitter text-sm"></i> X / Twitter
+                        </button>
+                        <button onclick="shareNewsItem('copy', ${article.id})" class="flex items-center justify-center gap-1.5 px-3 py-1.5 bg-slate-200 hover:bg-slate-300 text-slate-700 rounded-xl text-xs font-bold transition-all-300">
+                            <i class="fa-solid fa-link text-sm"></i> Salin Link
+                        </button>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden aspect-video max-h-80 w-full bg-emerald-950 flex items-center justify-center">
+                    <img src="${article.img}" class="w-full h-full object-cover" alt="Cover Detail" onerror="this.src='https://placehold.co/800x450/064e3b/ffffff?text=LPA+HPPMI+Maros'">
+                </div>
+
+                <div class="prose max-w-none text-slate-700 text-sm sm:text-base leading-relaxed space-y-4">
+                    ${article.content}
+                </div>
+
+                <div class="pt-6 border-t border-slate-200 mt-8 space-y-4">
+                    <h4 class="font-bold text-slate-900 text-sm flex items-center justify-between">
+                        <span>Kolom Kritik & Tanggapan (${article.comments ? article.comments.length : 0})</span>
+                        <i class="fa-regular fa-comments text-hppmi-green"></i>
+                    </h4>
+                    
+                    <div class="space-y-3" id="comments-box">
+                        ${commentsHtml}
+                    </div>
+
+                    <div class="pt-3 border-t border-dashed border-slate-200 space-y-3">
+                        <h5 class="text-xs font-bold text-slate-700 uppercase tracking-wider">Tinggalkan Tanggapan Intelektual</h5>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <input type="text" id="com-name" placeholder="Nama Anda" class="px-3 py-2 rounded-xl text-xs border border-slate-200 focus:outline-none focus:ring-1 focus:ring-hppmi-green">
+                            <button onclick="submitComment()" class="py-2 px-4 bg-hppmi-green hover:bg-hppmi-darkgreen text-white text-xs font-bold rounded-xl transition-all-300">Kirim Tanggapan</button>
+                        </div>
+                        <textarea id="com-text" rows="2" placeholder="Tulis kritik, saran, atau komentar membangun Anda mengenai topik riset berita ini..." class="w-full p-3 rounded-xl text-xs border border-slate-200 focus:outline-none focus:ring-1 focus:ring-hppmi-green"></textarea>
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeReadModal() {
+            const modal = document.getElementById('read-modal');
+            modal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+            currentOpenArticleId = null;
+        }
+
+        // --- STREAMING_CHUNK: Powering multiplatform sharing logic with iframe clipboard fallback ---
+        function shareNewsItem(platform, id) {
+            const article = hp_data.news.find(n => n.id === id);
+            if (!article) return;
+
+            // Generate deep-link share URL based on current origin
+            const pageUrl = window.location.href.split('?')[0];
+            const shareUrl = `${pageUrl}?news=${id}`;
+            const messageText = `Baca rilis kabar terbaru dari HPPMI Maros:\n"${article.title}"\nSelengkapnya dapat diakses di: `;
+
+            switch (platform) {
+                case 'whatsapp':
+                    window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(messageText + shareUrl)}`, '_blank');
+                    break;
+                case 'facebook':
+                    window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`, '_blank');
+                    break;
+                case 'twitter':
+                    window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(messageText)}&url=${encodeURIComponent(shareUrl)}`, '_blank');
+                    break;
+                case 'copy':
+                    // Safe clipboard execution for iframe sandbox containers
+                    const tempInput = document.createElement("input");
+                    tempInput.value = shareUrl;
+                    document.body.appendChild(tempInput);
+                    tempInput.select();
+                    document.execCommand("copy");
+                    document.body.removeChild(tempInput);
+                    showToast("Tautan Disalin", "Tautan artikel telah berhasil disimpan di papan klip!", "success");
+                    break;
+            }
+        }
+
+        function submitComment() {
+            const name = document.getElementById('com-name').value.trim();
+            const text = document.getElementById('com-text').value.trim();
+
+            if (!name || !text) {
+                showToast("Kesalahan", "Harap isi nama dan tanggapan tertulis Anda.", "error");
+                return;
+            }
+
+            const article = hp_data.news.find(n => n.id === currentOpenArticleId);
+            if (article) {
+                const dateStr = "Baru Saja";
+                article.comments.push({ name, date: dateStr, text });
+                
+                document.getElementById('com-name').value = '';
+                document.getElementById('com-text').value = '';
+
+                openReadModal(currentOpenArticleId);
+                showToast("Komentar Dikirim", "Tanggapan kritis Anda telah ditambahkan secara kolaboratif.", "success");
+            }
+        }
+
+        // --- OPEN RESEARCH PAPERS DETAIL MODAL ---
+        function openResearchDetail(paperId) {
+            const paper = hp_data.research[paperId];
+            if (!paper) return;
+
+            const modal = document.getElementById('read-modal');
+            const body = document.getElementById('read-modal-body');
+
+            body.innerHTML = `
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between text-xs text-slate-400">
+                        <span class="px-3 py-1 bg-amber-100 text-amber-800 font-bold rounded-full uppercase tracking-wider">Hasil Riset Daerah</span>
+                        <span>Dipublikasi: ${paper.date}</span>
+                    </div>
+                    <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-tight">${paper.title}</h2>
+                    <div class="flex items-center gap-3 text-xs text-slate-500 pb-2 border-b border-slate-100">
+                        <span><i class="fa-regular fa-file-pdf mr-1.5 text-red-500"></i> Tim Peneliti: <strong>${paper.author}</strong></span>
+                    </div>
+                </div>
+
+                <div class="prose max-w-none text-slate-700 text-sm sm:text-base leading-relaxed space-y-4 pt-4">
+                    ${paper.fullText}
+                </div>
+
+                <div class="p-4 bg-emerald-50 rounded-2xl border border-emerald-100 flex items-start gap-3 mt-6">
+                    <i class="fa-solid fa-circle-info text-hppmi-green mt-0.5 text-base sm:text-lg"></i>
+                    <div>
+                        <h4 class="font-bold text-hppmi-darkgreen text-xs sm:text-sm">Unduh Dokumen Lengkap</h4>
+                        <p class="text-[11px] text-slate-500 mt-0.5">Dokumen penelitian lengkap tersedia secara gratis bagi instansi pemerintah dan akademisi untuk referensi pembangunan daerah Maros.</p>
+                        <button onclick="downloadPaperMock('${paper.title}')" class="mt-2.5 px-4 py-1.5 bg-hppmi-green hover:bg-hppmi-darkgreen text-white text-[11px] font-bold rounded-lg transition-all-300">Salin Link Dokumen</button>
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function downloadPaperMock(title) {
+            const mockUrl = `https://hppmi-maros.org/riset/download?file=${encodeURIComponent(title)}`;
+            const tempInput = document.createElement("input");
+            tempInput.value = mockUrl;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            showToast("Tautan Disalin", "Tautan dokumen riset disalin ke papan klip Anda.", "success");
+        }
+
+        // --- JOIN MODAL CONTROLLER ---
+        function openJoinModal() {
+            document.getElementById('join-modal').classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeJoinModal() {
+            document.getElementById('join-modal').classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        function handleJoinSubmit(e) {
+            e.preventDefault();
+            
+            const newMember = {
+                id: Date.now(),
+                name: document.getElementById('reg-name').value,
+                status: document.getElementById('reg-status').value,
+                subdistrict: document.getElementById('reg-subdistrict').value,
+                campus: document.getElementById('reg-campus').value,
+                phone: document.getElementById('reg-phone').value,
+                date: "Hari Ini",
+                approved: "pending"
+            };
+
+            // Store in database
+            hp_data.registrations.unshift(newMember);
+
+            closeJoinModal();
+            document.getElementById('join-form').reset();
+            showToast("Pendaftaran Terkirim", "Terima kasih! PB HPPMI Maros akan memverifikasi berkas Anda. Sila hubungi admin via dashboard pengurus.", "success");
+            
+            // Refresh stats if admin dashboard is open
+            if (isAdminAuthenticated) {
+                updateAdminView();
+            }
+        }
+
+        // --- STREAMING_CHUNK: Powering the Admin Dashboard login & CRUD operations ---
+        // --- ADMIN LOGIN GATEWAY & AUTHENTICATION ---
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const user = document.getElementById('admin-user').value;
+            const pass = document.getElementById('admin-pass').value;
+
+            // Simple demo authentication logic
+            if (user === "admin" && pass === "admin") {
+                isAdminAuthenticated = true;
+                showToast("Akses Diterima", "Selamat datang di Core System PB HPPMI Maros.", "success");
+                updateAdminView();
+            } else {
+                showToast("Sandi Salah", "Username atau Password salah! Gunakan akun resmi.", "error");
+            }
+        }
+
+        function logoutAdmin() {
+            isAdminAuthenticated = false;
+            showToast("Logout Berhasil", "Sesi administrator telah diakhiri secara aman.", "success");
+            updateAdminView();
+        }
+
+        // --- DYNAMIC ADMNISTRATIVE VIEW HANDLERS ---
+        function updateAdminView() {
+            const loginGate = document.getElementById('admin-login-gate');
+            const dashboardPanel = document.getElementById('admin-dashboard-panel');
+
+            if (!isAdminAuthenticated) {
+                loginGate.classList.remove('hidden');
+                dashboardPanel.classList.add('hidden');
+                return;
+            }
+
+            // Show authorized dashboard
+            loginGate.classList.add('hidden');
+            dashboardPanel.classList.remove('hidden');
+
+            // Render stats counters
+            document.getElementById('stat-registrations').innerText = hp_data.registrations.length;
+            document.getElementById('stat-news').innerText = hp_data.news.length;
+            document.getElementById('stat-network').innerText = hp_data.network.length;
+
+            renderAdminRegistrations();
+            renderAdminNewsList();
+        }
+
+        // Render Membership queues for Admin
+        function renderAdminRegistrations() {
+            const container = document.getElementById('admin-registrations-list');
+            container.innerHTML = '';
+
+            if (hp_data.registrations.length === 0) {
+                container.innerHTML = '<p class="text-slate-400 text-xs text-center py-6">Tidak ada pengajuan keanggotaan saat ini.</p>';
+                return;
+            }
+
+            hp_data.registrations.forEach(reg => {
+                let statusBadge = '';
+                let actionButtons = '';
+
+                if (reg.approved === 'pending') {
+                    statusBadge = `<span class="px-2.5 py-0.5 bg-amber-500/10 text-amber-400 border border-amber-500/20 rounded-full font-bold">Menunggu</span>`;
+                    actionButtons = `
+                        <div class="flex gap-2">
+                            <button onclick="approveRegistration(${reg.id}, 'approved')" class="px-3 py-1 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg font-bold">Setujui</button>
+                            <button onclick="approveRegistration(${reg.id}, 'rejected')" class="px-3 py-1 bg-red-600/20 hover:bg-red-600 text-red-400 hover:text-white border border-red-500/30 rounded-lg font-bold">Tolak</button>
+                        </div>
+                    `;
+                } else if (reg.approved === 'approved') {
+                    statusBadge = `<span class="px-2.5 py-0.5 bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded-full font-bold">Disetujui</span>`;
+                    actionButtons = `<span class="text-[10px] text-slate-500 italic"><i class="fa-solid fa-circle-check text-emerald-500"></i> Aktif</span>`;
+                } else {
+                    statusBadge = `<span class="px-2.5 py-0.5 bg-red-500/10 text-red-400 border border-red-500/20 rounded-full font-bold">Ditolak</span>`;
+                    actionButtons = `<span class="text-[10px] text-slate-500 italic"><i class="fa-solid fa-ban text-red-500"></i> Non-Aktif</span>`;
+                }
+
+                const row = `
+                    <div class="p-4 bg-slate-900 border border-slate-700/60 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs">
+                        <div class="space-y-1">
+                            <div class="flex items-center gap-2">
+                                <h4 class="font-bold text-white text-sm">${reg.name}</h4>
+                                ${statusBadge}
+                            </div>
+                            <p class="text-slate-400">${reg.status} &bull; ${reg.campus} &bull; Kec. ${reg.subdistrict}</p>
+                            <p class="text-slate-500 text-[10px]">Kontak: ${reg.phone} | Dikirim: ${reg.date}</p>
+                        </div>
+                        <div class="flex items-center gap-2 self-end sm:self-auto">
+                            ${actionButtons}
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += row;
+            });
+        }
+
+        // Handle Approval flow
+        function approveRegistration(id, status) {
+            const reg = hp_data.registrations.find(r => r.id === id);
+            if (reg) {
+                reg.approved = status;
+                showToast(status === 'approved' ? "Anggota Disetujui" : "Anggota Ditolak", `Pendaftaran atas nama ${reg.name} telah diproses.`, "success");
+                updateAdminView();
+            }
+        }
+
+        // Render current news for dynamic administrative modifications (CRUD)
+        function renderAdminNewsList() {
+            const container = document.getElementById('admin-news-list');
+            container.innerHTML = '';
+
+            hp_data.news.forEach(art => {
+                const row = `
+                    <div class="p-4 bg-slate-900 border border-slate-700/60 rounded-2xl flex items-center justify-between gap-4 text-xs">
+                        <div class="space-y-1 truncate">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 bg-blue-500/10 text-blue-400 border border-blue-500/20 rounded-full font-bold text-[9px]">${art.category}</span>
+                                <span class="text-slate-500">${art.date}</span>
+                            </div>
+                            <h4 class="font-bold text-white text-sm truncate max-w-md">${art.title}</h4>
+                            <p class="text-slate-400 truncate">Oleh: ${art.author}</p>
+                        </div>
+                        <div class="flex gap-2 shrink-0">
+                            <button onclick="prepareNewsForm('edit', ${art.id})" class="p-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-lg text-slate-300" title="Edit Artikel"><i class="fa-solid fa-pencil"></i></button>
+                            <button onclick="deleteNewsArticle(${art.id})" class="p-2 bg-red-950/40 hover:bg-red-900 border border-red-500/30 rounded-lg text-red-400" title="Hapus"><i class="fa-solid fa-trash"></i></button>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += row;
+            });
+        }
+
+        // Delete an article
+        function deleteNewsArticle(id) {
+            const idx = hp_data.news.findIndex(n => n.id === id);
+            if (idx > -1) {
+                const titleDeleted = hp_data.news[idx].title;
+                hp_data.news.splice(idx, 1);
+                showToast("Artikel Dihapus", "Artikel berita berhasil dihapus dari database & Google Sitemap.", "success");
+                updateAdminView();
+                renderNews(); // Refresh public news list in background
+            }
+        }
+
+        // Prepare/populate form for new or existing news
+        function prepareNewsForm(mode, id = null) {
+            const titleEl = document.getElementById('form-news-title');
+            const submitBtn = document.getElementById('btn-submit-news');
+            
+            if (mode === 'new') {
+                resetNewsForm();
+                titleEl.innerHTML = `<i class="fa-solid fa-plus text-blue-400"></i> Rilis Berita Intelektual`;
+                submitBtn.innerText = "Terbitkan Berita & Update Google Sitemap";
+            } else {
+                const art = hp_data.news.find(n => n.id === id);
+                if (art) {
+                    document.getElementById('form-news-id').value = art.id;
+                    document.getElementById('form-title').value = art.title;
+                    document.getElementById('form-category').value = art.category;
+                    document.getElementById('form-author').value = art.author;
+                    document.getElementById('form-summary').value = art.summary;
+                    document.getElementById('form-content').value = art.content;
+                    document.getElementById('form-img').value = art.img;
+
+                    titleEl.innerHTML = `<i class="fa-solid fa-pencil text-amber-400"></i> Edit Berita: #${art.id}`;
+                    submitBtn.innerText = "Simpan Perubahan Artikel";
+                    window.scrollTo({ top: document.getElementById('news-publish-form').offsetTop - 100, behavior: 'smooth' });
+                }
+            }
+        }
+
+        // Reset News Form fields
+        function resetNewsForm() {
+            document.getElementById('news-publish-form').reset();
+            document.getElementById('form-news-id').value = '';
+            document.getElementById('form-news-title').innerHTML = `<i class="fa-solid fa-file-pen text-amber-400"></i> Rilis Berita Intelektual`;
+            document.getElementById('btn-submit-news').innerText = "Terbitkan Berita & Update Google Sitemap";
+        }
+
+        // Handle Form Publishing / Editing Action
+        function handleNewsPublish(e) {
+            e.preventDefault();
+
+            const formId = document.getElementById('form-news-id').value;
+            const title = document.getElementById('form-title').value;
+            const category = document.getElementById('form-category').value;
+            const author = document.getElementById('form-author').value;
+            const summary = document.getElementById('form-summary').value;
+            const content = document.getElementById('form-content').value;
+            let img = document.getElementById('form-img').value.trim();
+
+            if (!img) {
+                img = `https://placehold.co/600x400/047857/ffffff?text=${encodeURIComponent(category)}`;
+            }
+
+            if (formId) {
+                // EDIT MODE
+                const art = hp_data.news.find(n => n.id === parseInt(formId));
+                if (art) {
+                    art.title = title;
+                    art.category = category;
+                    art.author = author;
+                    art.summary = summary;
+                    art.content = content;
+                    art.img = img;
+                    
+                    showToast("Rilis Diperbarui", "Perubahan berita berhasil disinkronisasi ke sitemap Google.", "success");
+                }
+            } else {
+                // NEW MODE
+                const newArt = {
+                    id: Date.now(),
+                    title,
+                    summary,
+                    content,
+                    category,
+                    date: "Hari Ini",
+                    author,
+                    img,
+                    readTime: "3 menit baca",
+                    featured: false,
+                    comments: []
+                };
+                
+                hp_data.news.unshift(newArt);
+                showToast("Berita Dirilis!", "Artikel berhasil dipublikasikan & didorong ke Google Search Console.", "success");
+            }
+
+            resetNewsForm();
+            updateAdminView();
+            renderNews(); // Refresh public layout
+        }
+
+        // --- TOAST NOTIFICATION CONTROLLER ---
+        function showToast(title, message, type = "success") {
+            const toast = document.getElementById('toast');
+            const toastTitle = document.getElementById('toast-title');
+            const toastMessage = document.getElementById('toast-message');
+            const toastIcon = document.getElementById('toast-icon');
+
+            toastTitle.innerText = title;
+            toastMessage.innerText = message;
+
+            if (type === "success") {
+                toastIcon.className = "w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center text-white flex-shrink-0";
+                toastIcon.innerHTML = `<i class="fa-solid fa-check"></i>`;
+            } else {
+                toastIcon.className = "w-8 h-8 rounded-full bg-amber-500 flex items-center justify-center text-white flex-shrink-0";
+                toastIcon.innerHTML = `<i class="fa-solid fa-exclamation"></i>`;
+            }
+
+            toast.classList.remove('translate-y-10', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-10', 'opacity-0');
+            }, 4500);
+        }
+
+        // --- WINDOW ONLOAD INITIALIZER ---
+        window.onload = function() {
+            loadNetwork('all');
+            renderNews();
+
+            // --- STREAMING_CHUNK: Parsing deep-linked routing parameters on system load ---
+            const urlParams = new URLSearchParams(window.location.search);
+            const targetNewsId = urlParams.get('news');
+            if (targetNewsId) {
+                const parsedId = parseInt(targetNewsId);
+                const articleExists = hp_data.news.some(n => n.id === parsedId);
+                if (articleExists) {
+                    navigateTo('berita');
+                    openReadModal(parsedId);
+                }
+            }
+        };
+    </script>
+</body>
+</html>
